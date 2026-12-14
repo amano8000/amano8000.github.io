@@ -1,0 +1,1 @@
+# amano8000.github.io
