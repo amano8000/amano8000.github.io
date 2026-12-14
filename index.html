@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SOC Analyst Portfolio - Security Operations, Incident Response, Threat Hunting">
+  <title>SOC Analyst Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- ASCII Background Animation -->
+  <canvas id="ascii-bg" aria-hidden="true"></canvas>
+
+  <!-- Floating Particles -->
+  <div id="particles" aria-hidden="true"></div>
+
+  <header class="hero">
+    <div class="container">
+      <div class="hero-badge">SOC Analyst</div>
+      <h1 class="glitch" data-text="Security Operations">Security Operations</h1>
+      <p class="tagline typewriter">Incident Response • Threat Hunting • Detection Engineering</p>
+      <div class="hero-stats">
+        <div class="stat"><span class="counter" data-target="3">0</span>+ Years Exp</div>
+        <div class="stat"><span class="counter" data-target="50">0</span>+ Rules Written</div>
+        <div class="stat"><span class="counter" data-target="200">0</span>+ Incidents Handled</div>
+      </div>
+      <a href="#contact" class="btn btn-primary">Get in Touch</a>
+      <a href="#projects" class="btn btn-secondary">View Projects</a>
+    </div>
+    <div class="scroll-indicator">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M12 5v14M19 12l-7 7-7-7"/>
+      </svg>
+    </div>
+  </header>
+
+  <main>
+    <section id="about" class="section reveal">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">01</span>
+          <h2>About Me</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-text">
+            <p>Security Operations Center analyst with a focus on <strong>incident detection</strong>, <strong>threat intelligence</strong>, and <strong>automated response</strong>. Passionate about building resilient detection pipelines and reducing mean-time-to-respond.</p>
+            <p>I specialize in transforming raw telemetry into actionable intelligence — from writing high-fidelity SIEM rules to orchestrating SOAR playbooks that automate Tier-1 triage. My approach combines deep MITRE ATT&CK knowledge with practical engineering to close detection gaps before adversaries exploit them.</p>
+          </div>
+          <div class="about-highlights">
+            <div class="highlight-card" style="--delay: 0">
+              <div class="highlight-icon">🔍</div>
+              <h3>SIEM Rule Development</h3>
+              <p>Splunk, Elastic, Sentinel — 100+ custom detections</p>
+            </div>
+            <div class="highlight-card" style="--delay: 1">
+              <div class="highlight-icon">⚡</div>
+              <h3>SOAR Automation</h3>
+              <p>Cortex XSOAR, Phantom — 80% Tier-1 auto-triaged</p>
+            </div>
+            <div class="highlight-card" style="--delay: 2">
+              <div class="highlight-icon">🛡️</div>
+              <h3>Threat Intelligence</h3>
+              <p>IOC enrichment, TTP mapping, feed management</p>
+            </div>
+            <div class="highlight-card" style="--delay: 3">
+              <div class="highlight-icon">📊</div>
+              <h3>Detection Engineering</h3>
+              <p>Sigma rules, ATT&CK coverage, false positive reduction</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section alt reveal">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">02</span>
+          <h2>Technical Arsenal</h2>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-category" style="--i: 0">
+            <div class="skill-header">
+              <span class="skill-icon">📡</span>
+              <h3>SIEM & Detection</h3>
+            </div>
+            <ul>
+              <li><span>Splunk</span> <span class="skill-level" data-level="90"></span></li>
+              <li><span>Elastic Stack</span> <span class="skill-level" data-level="85"></span></li>
+              <li><span>Microsoft Sentinel</span> <span class="skill-level" data-level="80"></span></li>
+              <li><span>Sigma / MITRE ATT&CK</span> <span class="skill-level" data-level="95"></span></li>
+            </ul>
+          </div>
+          <div class="skill-category" style="--i: 1">
+            <div class="skill-header">
+              <span class="skill-icon">🤖</span>
+              <h3>Automation & Response</h3>
+            </div>
+            <ul>
+              <li><span>Cortex XSOAR</span> <span class="skill-level" data-level="85"></span></li>
+              <li><span>Python Security Automation</span> <span class="skill-level" data-level="90"></span></li>
+              <li><span>REST APIs & Webhooks</span> <span class="skill-level" data-level="88"></span></li>
+              <li><span>Playbook Development</span> <span class="skill-level" data-level="82"></span></li>
+            </ul>
+          </div>
+          <div class="skill-category" style="--i: 2">
+            <div class="skill-header">
+              <span class="skill-icon">🎯</span>
+              <h3>Threat Intelligence</h3>
+            </div>
+            <ul>
+              <li><span>IOC Enrichment APIs</span> <span class="skill-level" data-level="88"></span></li>
+              <li><span>ATT&CK Navigator</span> <span class="skill-level" data-level="92"></span></li>
+              <li><span>Threat Feed Management</span> <span class="skill-level" data-level="80"></span></li>
+              <li><span>Malware Analysis Basics</span> <span class="skill-level" data-level="70"></span></li>
+            </ul>
+          </div>
+          <div class="skill-category" style="--i: 3">
+            <div class="skill-header">
+              <span class="skill-icon">☁️</span>
+              <h3>Cloud & Network</h3>
+            </div>
+            <ul>
+              <li><span>AWS Security Hub</span> <span class="skill-level" data-level="75"></span></li>
+              <li><span>Microsoft 365 Defender</span> <span class="skill-level" data-level="80"></span></li>
+              <li><span>Zeek / Suricata</span> <span class="skill-level" data-level="78"></span></li>
+              <li><span>Container Security</span> <span class="skill-level" data-level="65"></span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="certifications" class="section reveal">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">03</span>
+          <h2>Certifications</h2>
+        </div>
+        <div class="certs-grid">
+          <div class="cert" style="--i: 0">
+            <div class="cert-badge">Verified</div>
+            <h3>CompTIA Security+</h3>
+            <p>Core security foundations</p>
+            <div class="cert-meta">SY0-601 • 2023</div>
+          </div>
+          <div class="cert" style="--i: 1">
+            <div class="cert-badge">Verified</div>
+            <h3>Blue Team Level 1</h3>
+            <p>Security Operations & Defense</p>
+            <div class="cert-meta">BTL1 • 2023</div>
+          </div>
+          <div class="cert" style="--i: 2">
+            <div class="cert-badge">Verified</div>
+            <h3>Splunk Core Certified</h3>
+            <p>Search, Reports, Dashboards</p>
+            <div class="cert-meta">SCCU • 2022</div>
+          </div>
+          <div class="cert" style="--i: 3">
+            <div class="cert-badge">Verified</div>
+            <h3>eJPT</h3>
+            <p>Penetration Testing Fundamentals</p>
+            <div class="cert-meta">eLearnSecurity • 2022</div>
+          </div>
+          <div class="cert" style="--i: 4">
+            <div class="cert-badge">In Progress</div>
+            <h3>GCFA</h3>
+            <p>Certified Forensic Analyst</p>
+            <div class="cert-meta">GIAC • Studying</div>
+          </div>
+          <div class="cert" style="--i: 5">
+            <div class="cert-badge">Planned</div>
+            <h3>GNFA</h3>
+            <p>Network Forensic Analyst</p>
+            <div class="cert-meta">GIAC • 2025 Target</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section alt reveal">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">04</span>
+          <h2>Featured Projects</h2>
+        </div>
+        <div class="projects-grid">
+          <article class="project" tabindex="0">
+            <div class="project-header">
+              <span class="project-tag">SOAR</span>
+              <span class="project-year">2024</span>
+            </div>
+            <h3>Phishing Detection Automation</h3>
+            <p>Built a SOAR playbook that triages user-reported phishing emails, extracts IOCs, enriches via VirusTotal/URLScan/AbuseIPDB, and auto-blocks malicious indicators in firewall/proxy. Reduced MTTR from 45min to <2min.</p>
+            <div class="project-tags">
+              <span>Python</span><span>Cortex XSOAR</span><span>VirusTotal API</span><span>REST</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="project-link">View Code</a>
+              <a href="#" class="project-link">Writeup</a>
+            </div>
+          </article>
+          <article class="project" tabindex="0">
+            <div class="project-header">
+              <span class="project-tag">Detection</span>
+              <span class="project-year">2024</span>
+            </div>
+            <h3>MITRE ATT&CK Coverage Dashboard</h3>
+            <p>Developed a Splunk dashboard mapping 200+ detection rules to MITRE ATT&CK techniques with real-time coverage scoring, gap analysis, and priority recommendations for rule development.</p>
+            <div class="project-tags">
+              <span>Splunk</span><span>MITRE ATT&CK</span><span>Sigma</span><span>Dashboard</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="project-link">View Code</a>
+              <a href="#" class="project-link">Demo</a>
+            </div>
+          </article>
+          <article class="project" tabindex="0">
+            <div class="project-header">
+              <span class="project-tag">Integration</span>
+              <span class="project-year">2023</span>
+            </div>
+            <h3>Malware Sandbox Integration</h3>
+            <p>Integrated Hybrid Analysis & ANY.RUN APIs with SIEM for automated sample detonation, behavioral IOC extraction (MITRE techniques, network indicators, file drops), and alert enrichment.</p>
+            <div class="project-tags">
+              <span>Python</span><span>REST API</span><span>Elastic</span><span>STIX</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="project-link">View Code</a>
+              <a href="#" class="project-link">Docs</a>
+            </div>
+          </article>
+          <article class="project" tabindex="0">
+            <div class="project-header">
+              <span class="project-tag">Framework</span>
+              <span class="project-year">2023</span>
+            </div>
+            <h3>Log Source Onboarding Framework</h3>
+            <p>Created standardized onboarding runbooks for new log sources: parsing configs (CIM/ECS), field mappings, detection rule templates, validation queries, and health monitoring dashboards.</p>
+            <div class="project-tags">
+              <span>Documentation</span><span>Splunk/Elastic</span><span>CIM/ECS</span><span>Runbooks</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="project-link">View Code</a>
+              <a href="#" class="project-link">Template</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="section reveal">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">05</span>
+          <h2>Experience</h2>
+        </div>
+        <div class="timeline">
+          <div class="timeline-item" style="--i: 0">
+            <div class="timeline-marker"></div>
+            <div class="timeline-date">2023 — Present</div>
+            <div class="timeline-content">
+              <h3>SOC Analyst Tier 2</h3>
+              <p class="company">CyberSec Solutions Inc.</p>
+              <ul>
+                <li>Investigate and escalate high-severity alerts from Splunk Enterprise Security & Microsoft Sentinel</li>
+                <li>Developed and tuned 50+ detection rules reducing false positives by 42%</li>
+                <li>Authored 12 SOAR playbooks for malware, phishing, credential theft, and data exfiltration response</li>
+                <li>Conducted threat hunts using MITRE ATT&CK; discovered 3 novel attack patterns in cloud environments</li>
+                <li>Mentored 2 Tier-1 analysts on triage workflows and detection logic</li>
+              </ul>
+            </div>
+          </div>
+          <div class="timeline-item" style="--i: 1">
+            <div class="timeline-marker"></div>
+            <div class="timeline-date">2021 — 2023</div>
+            <div class="timeline-content">
+              <h3>SOC Analyst Tier 1</h3>
+              <p class="company">SecureNet MSSP</p>
+              <ul>
+                <li>24/7 monitoring of security alerts across 500+ endpoints and cloud workloads</li>
+                <li>Triaged 50+ alerts/day; escalated 15+ true positives to Tier 2 per week</li>
+                <li>Created runbooks for 20+ common alert types (brute force, impossible travel, beaconing, etc.)</li>
+                <li>Maintained threat intelligence feed integrations (AlienVault OTX, AbuseIPDB, custom feeds)</li>
+                <li>Achieved 99.2% SLA compliance for alert acknowledgment</li>
+              </ul>
+            </div>
+          </div>
+          <div class="timeline-item" style="--i: 2">
+            <div class="timeline-marker"></div>
+            <div class="timeline-date">2019 — 2021</div>
+            <div class="timeline-content">
+              <h3>IT Security Intern</h3>
+              <p class="company">TechStart Labs</p>
+              <ul>
+                <li>Assisted with vulnerability scanning (Nessus, OpenVAS) and patch management</li>
+                <li>Built Splunk dashboards for failed login monitoring and privileged access tracking</li>
+                <li>Automated log collection from 50+ Linux/Windows hosts using Universal Forwarders</li>
+                <li>Completed Security+ and BTL1 certifications during tenure</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section alt reveal">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">06</span>
+          <h2>Let's Connect</h2>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-info">
+            <p>Open to discussing detection engineering, threat hunting, or SOC automation opportunities. Also happy to chat about MITRE ATT&CK, Sigma rules, or the latest adversary techniques.</p>
+            <div class="contact-links">
+              <a href="https://linkedin.com/in/yourprofile" target="_blank" rel="noopener" class="contact-btn">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                <span>LinkedIn</span>
+              </a>
+              <a href="https://github.com/yourusername" target="_blank" rel="noopener" class="contact-btn">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+                <span>GitHub</span>
+              </a>
+              <a href="mailto:your.email@example.com" class="contact-btn">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                <span>Email</span>
+              </a>
+              <a href="https://tryhackme.com/p/yourprofile" target="_blank" rel="noopener" class="contact-btn">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                <span>TryHackMe</span>
+              </a>
+            </div>
+          </div>
+          <div class="contact-form">
+            <form id="contact-form" action="https://formspree.io/f/yourformid" method="POST">
+              <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" required>
+              </div>
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+              </div>
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary">Send Message</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>Built with GitHub Pages • <a href="https://github.com/yourusername/portfolio" target="_blank">Source Code</a> • <span id="year"></span></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
